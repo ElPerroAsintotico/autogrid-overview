@@ -19,6 +19,20 @@ Job boards disagree about where the role, employer and location belong on a page
 
 The listing and my progress have different lifetimes. The employer writes the requirements; I track what happened after I applied. That distinction is what makes the tracker useful once I’ve closed the original tab.
 
+## What survives after the tab closes?
+
+Imagine I save two engineering roles at the same company, one in Dublin and one in Madrid. A search for the company should bring back both. A location search should narrow the list to one. If I get an interview for the Dublin role, only that application has moved forward.
+
+That example explains why I keep three questions separate:
+
+| Question | Where the answer comes from |
+| --- | --- |
+| Which vacancy did I see? | The listing open in the browser when I chose Save |
+| How can I find it again? | Fields such as employer, title and location extracted from the page |
+| What happened after I saved it? | Status changes I record in the tracker |
+
+This distinction also helps when checking an extraction. A board can mention the employer’s headquarters, the role’s location and a list of other offices on a single page. Finding a city in the text is easy. Checking that it belongs to the advertised role is the useful test.
+
 ## Implementation
 
 | Part | Responsibility |
